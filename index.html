@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <!-- =========================================================
+       HTML5 Meta Tags & SEO Basics
+       ========================================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduAI Hub — A modern, curated directory of the best free and student-friendly AI tools for coding, writing, design, and exam prep.">
+  <meta name="keywords" content="AI tools for students, EduAI Hub, HTML5, CSS3, Bootstrap 5, coding AI, study tools">
+  <meta name="author" content="Lakshay Mittal">
+  <meta property="og:title" content="EduAI Hub | Best AI Tools for Students">
+  <meta property="og:description" content="Discover curated AI tools with student perks, 3D interactive cards, CSS3 animations, and responsible study guides.">
+  <meta property="og:type" content="website">
+
+  <title>EduAI Hub | Next-Gen AI Tools for Students</title>
+
+  <!-- SVG Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%236366f1'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='58'>⚡</text></svg>">
+
+  <!-- Google Fonts (Plus Jakarta Sans & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External Custom CSS (Bootstrap Customization & CSS3 Effects) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       SEMANTIC HEADER & GLASSMORPHIC STICKY NAVBAR
+       ========================================================= -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark glass-nav py-3" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#">
+          <span class="brand-icon d-inline-flex align-items-center justify-content-center">
+            <i class="bi bi-lightning-charge-fill"></i>
+          </span>
+          <span>EduAI <span class="text-gradient">Hub</span></span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#tools">Directory</a></li>
+            <li class="nav-item"><a class="nav-link" href="#animations">Animations</a></li>
+            <li class="nav-item"><a class="nav-link" href="#compare">Compare</a></li>
+            <li class="nav-item"><a class="nav-link" href="#media">Study Guide</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          </ul>
+          <div class="d-flex gap-2">
+            <a href="#submit-tool" class="btn btn-glow btn-sm px-3 py-2 fw-semibold">
+              <i class="bi bi-plus-lg me-1"></i> Submit Tool
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (Mesh Gradient, Animations, Stats)
+         ========================================================= -->
+    <section class="hero-section position-relative overflow-hidden py-5">
+      <!-- Decorative CSS Glow Orbs -->
+      <div class="glow-orb orb-1" aria-hidden="true"></div>
+      <div class="glow-orb orb-2" aria-hidden="true"></div>
+
+      <div class="container position-relative z-1 py-5 text-center">
+        <h1 class="display-3 fw-extrabold mb-3 fade-up delay-1">
+          Build Faster &amp; Study Smarter<br>
+          with <span class="text-gradient">Next-Gen AI Tools</span>
+        </h1>
+
+        <p class="lead text-secondary mx-auto mb-4 fade-up delay-2" style="max-width: 680px;">
+          A <strong>minimalist, distraction-free</strong> directory of the best <em>free &amp; freemium</em> AI tools for coding, research, presentations, and exam prep. Press <kbd>Ctrl</kbd> + <kbd>F</kbd> anytime to jump straight to a tool.
+        </p>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3 mb-5 fade-up delay-3">
+          <a href="#tools" class="btn btn-glow btn-lg px-4 py-3 fw-semibold">
+            Explore Directory <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+          <a href="#animations" class="btn btn-outline-glass btn-lg px-4 py-3 fw-semibold">
+            <i class="bi bi-stars me-2"></i>CSS3 Animations
+          </a>
+        </div>
+
+        <!-- Quick Trust Metrics (Bootstrap Responsive Grid) -->
+        <div class="row g-3 justify-content-center mt-2 fade-up delay-3">
+          <div class="col-6 col-md-3">
+            <div class="stat-card p-3">
+              <div class="h3 fw-bold mb-0 text-white">50+</div>
+              <small class="text-secondary">Curated Tools</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card p-3">
+              <div class="h3 fw-bold mb-0 text-gradient">100%</div>
+              <small class="text-secondary">Free Tiers Listed</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card p-3">
+              <div class="h3 fw-bold mb-0 text-white">4</div>
+              <small class="text-secondary">Core Categories</small>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card p-3">
+              <div class="h3 fw-bold mb-0 text-white">Zero</div>
+              <small class="text-secondary">Signup Required</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TOOLS DIRECTORY — 3D FLIP CARDS ON HOVER
+         ========================================================= -->
+    <section id="tools" class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="section-eyebrow">CURATED STACK</span>
+          <h2 class="section-title fw-bold mt-2">Featured Student AI Tools</h2>
+          <p class="text-secondary mt-3 mx-auto" style="max-width: 580px;">
+            Hover over any card to flip it in 3D and explore <mark class="custom-mark">student-friendly</mark> features and quick links.
+          </p>
+        </div>
+
+        <!-- Bootstrap Interactive Category Tabs (Nav Pills) -->
+        <ul class="nav nav-pills justify-content-center gap-2 mb-5 custom-pills" id="toolTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="all-tab" data-bs-toggle="pill" data-bs-target="#tab-all" type="button" role="tab">
+              <i class="bi bi-grid-fill me-1"></i> All Tools
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="coding-tab" data-bs-toggle="pill" data-bs-target="#tab-coding" type="button" role="tab">
+              <i class="bi bi-code-slash me-1"></i> Coding
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="writing-tab" data-bs-toggle="pill" data-bs-target="#tab-writing" type="button" role="tab">
+              <i class="bi bi-pen me-1"></i> Research &amp; Writing
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="design-tab" data-bs-toggle="pill" data-bs-target="#tab-design" type="button" role="tab">
+              <i class="bi bi-palette me-1"></i> Design &amp; Slides
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tab Panes -->
+        <div class="tab-content" id="toolTabsContent">
+          <!-- ALL TOOLS TAB (3D FLIP CARDS) -->
+          <div class="tab-pane fade show active" id="tab-all" role="tabpanel">
+            <div class="row g-4">
+
+              <!-- Flip Card 1: ChatGPT -->
+              <article class="col-12 col-md-6 col-lg-4">
+                <div class="flip-card" tabindex="0">
+                  <div class="flip-card-inner">
+                    <!-- Front Side -->
+                    <div class="flip-card-front">
+                      <div class="flip-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80" alt="Abstract neural network representing ChatGPT" loading="lazy">
+                        <span class="badge badge-category">Writing &amp; Study</span>
+                      </div>
+                      <div class="flip-front-body">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <h3 class="h5 fw-bold mb-0 text-white">ChatGPT</h3>
+                          <span class="badge bg-success-subtle text-success border border-success-subtle">Freemium</span>
+                        </div>
+                        <p class="small text-secondary mb-0">Tutoring | Study Notes</p>
+                      </div>
+                    </div>
+                    <!-- Back Side (Revealed on Hover) -->
+                    <div class="flip-card-back">
+                      <span class="badge bg-white bg-opacity-25 text-white mb-2">Writing &amp; Study</span>
+                      <h3 class="h4 fw-bold text-white mb-2">ChatGPT</h3>
+                      <p class="small text-white-75 mb-3">
+                        Summarize dense textbook chapters, generate viva practice quizzes, and debug tricky code errors in seconds.
+                      </p>
+                      <div class="d-flex gap-2 justify-content-center">
+                        <a href="https://chatgpt.com" target="_blank" rel="noopener" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">Visit Tool</a>
+                        <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#modalChatGPT" aria-label="ChatGPT Details">
+                          <i class="bi bi-info-circle"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Flip Card 2: GitHub Copilot -->
+              <article class="col-12 col-md-6 col-lg-4">
+                <div class="flip-card" tabindex="0">
+                  <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                      <div class="flip-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80" alt="Dark code editor screen representing GitHub Copilot" loading="lazy">
+                        <span class="badge badge-category">Coding</span>
+                      </div>
+                      <div class="flip-front-body">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <h3 class="h5 fw-bold mb-0 text-white">GitHub Copilot</h3>
+                          <span class="badge bg-info-subtle text-info border border-info-subtle">Free for Students</span>
+                        </div>
+                        <p class="small text-secondary mb-0">Coding | VS Code AI</p>
+                      </div>
+                    </div>
+                    <div class="flip-card-back">
+                      <span class="badge bg-white bg-opacity-25 text-white mb-2">Free Student Pack</span>
+                      <h3 class="h4 fw-bold text-white mb-2">GitHub Copilot</h3>
+                      <p class="small text-white-75 mb-3">
+                        Your AI pair programmer inside VS Code that autocompletes functions, explains errors, and supports HTML, CSS, JS &amp; Python.
+                      </p>
+                      <div class="d-flex gap-2 justify-content-center">
+                        <a href="https://github.com/features/copilot" target="_blank" rel="noopener" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">Visit Tool</a>
+                        <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#modalCopilot" aria-label="GitHub Copilot Details">
+                          <i class="bi bi-info-circle"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Flip Card 3: Canva Magic Studio -->
+              <article class="col-12 col-md-6 col-lg-4">
+                <div class="flip-card" tabindex="0">
+                  <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                      <div class="flip-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=700&q=80" alt="Abstract 3D design shapes representing Canva" loading="lazy">
+                        <span class="badge badge-category">Design</span>
+                      </div>
+                      <div class="flip-front-body">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <h3 class="h5 fw-bold mb-0 text-white">Canva Magic Studio</h3>
+                          <span class="badge bg-success-subtle text-success border border-success-subtle">Freemium</span>
+                        </div>
+                        <p class="small text-secondary mb-0">Design | Presentations</p>
+                      </div>
+                    </div>
+                    <div class="flip-card-back">
+                      <span class="badge bg-white bg-opacity-25 text-white mb-2">Design &amp; Slides</span>
+                      <h3 class="h4 fw-bold text-white mb-2">Canva Magic Studio</h3>
+                      <p class="small text-white-75 mb-3">
+                        Turn rough lecture notes into polished slide decks, posters, and clean infographics with 1-click layouts.
+                      </p>
+                      <div class="d-flex gap-2 justify-content-center">
+                        <a href="https://www.canva.com" target="_blank" rel="noopener" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">Visit Tool</a>
+                        <button type="button" class="btn btn-outline-light btn-sm rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#modalCanva" aria-label="Canva Details">
+                          <i class="bi bi-info-circle"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Flip Card 4: Perplexity AI -->
+              <article class="col-12 col-md-6 col-lg-4">
+                <div class="flip-card" tabindex="0">
+                  <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                      <div class="flip-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="Open research books representing Perplexity AI" loading="lazy">
+                        <span class="badge badge-category">Research</span>
+                      </div>
+                      <div class="flip-front-body">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <h3 class="h5 fw-bold mb-0 text-white">Perplexity AI</h3>
+                          <span class="badge bg-success-subtle text-success border border-success-subtle">Free Tier</span>
+                        </div>
+                        <p class="small text-secondary mb-0">Citations | Academic Search</p>
+                      </div>
+                    </div>
+                    <div class="flip-card-back">
+                      <span class="badge bg-white bg-opacity-25 text-white mb-2">Cited Research</span>
+                      <h3 class="h4 fw-bold text-white mb-2">Perplexity AI</h3>
+                      <p class="small text-white-75 mb-3">
+                        An AI answer engine that backs every claim with live clickable web citations—ideal for reports and papers.
+                      </p>
+                      <a href="https://www.perplexity.ai" target="_blank" rel="noopener" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">Visit Tool</a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Flip Card 5: Cursor IDE -->
+              <article class="col-12 col-md-6 col-lg-4">
+                <div class="flip-card" tabindex="0">
+                  <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                      <div class="flip-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80" alt="Laptop with code representing Cursor IDE" loading="lazy">
+                        <span class="badge badge-category">Coding</span>
+                      </div>
+                      <div class="flip-front-body">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <h3 class="h5 fw-bold mb-0 text-white">Cursor IDE</h3>
+                          <span class="badge bg-success-subtle text-success border border-success-subtle">Freemium</span>
+                        </div>
+                        <p class="small text-secondary mb-0">AI Editor | Multi-file Refactors</p>
+                      </div>
+                    </div>
+                    <div class="flip-card-back">
+                      <span class="badge bg-white bg-opacity-25 text-white mb-2">AI Code Editor</span>
+                      <h3 class="h4 fw-bold text-white mb-2">Cursor IDE</h3>
+                      <p class="small text-white-75 mb-3">
+                        Built on VS Code, it understands your entire project folder for codebase-wide Q&amp;A and instant diff previews.
+                      </p>
+                      <a href="https://cursor.com" target="_blank" rel="noopener" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">Visit Tool</a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Flip Card 6: Gamma -->
+              <article class="col-12 col-md-6 col-lg-4">
+                <div class="flip-card" tabindex="0">
+                  <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                      <div class="flip-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=700&q=80" alt="Minimal UI wireframe representing Gamma App" loading="lazy">
+                        <span class="badge badge-category">Slides</span>
+                      </div>
+                      <div class="flip-front-body">
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                          <h3 class="h5 fw-bold mb-0 text-white">Gamma</h3>
+                          <span class="badge bg-success-subtle text-success border border-success-subtle">Free Credits</span>
+                        </div>
+                        <p class="small text-secondary mb-0">Slide Decks | PPTX Export</p>
+                      </div>
+                    </div>
+                    <div class="flip-card-back">
+                      <span class="badge bg-white bg-opacity-25 text-white mb-2">Instant Slides</span>
+                      <h3 class="h4 fw-bold text-white mb-2">Gamma</h3>
+                      <p class="small text-white-75 mb-3">
+                        Generate sleek, responsive slide decks and project showcases from a single prompt or pasted outline.
+                      </p>
+                      <a href="https://gamma.app" target="_blank" rel="noopener" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">Visit Tool</a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- CODING TAB -->
+          <div class="tab-pane fade" id="tab-coding" role="tabpanel">
+            <div class="row g-4 justify-content-center">
+              <article class="col-12 col-md-6 col-lg-5">
+                <div class="card tool-card h-100 p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h5 fw-bold mb-0"><i class="bi bi-github me-2 text-info"></i>GitHub Copilot</h3>
+                    <span class="badge bg-info-subtle text-info">Free for Students</span>
+                  </div>
+                  <p class="text-secondary small">Autocompletes functions and explains compiler errors right inside VS Code. Claim free access with your college ID.</p>
+                  <a href="https://github.com/features/copilot" target="_blank" rel="noopener" class="btn btn-glow btn-sm mt-auto">Open GitHub Copilot</a>
+                </div>
+              </article>
+              <article class="col-12 col-md-6 col-lg-5">
+                <div class="card tool-card h-100 p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h5 fw-bold mb-0"><i class="bi bi-terminal me-2 text-info"></i>Cursor IDE</h3>
+                    <span class="badge bg-success-subtle text-success">Freemium</span>
+                  </div>
+                  <p class="text-secondary small">AI-first editor that indexes your project files so you can refactor HTML, CSS, and JS across multiple files cleanly.</p>
+                  <a href="https://cursor.com" target="_blank" rel="noopener" class="btn btn-glow btn-sm mt-auto">Open Cursor IDE</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- WRITING TAB -->
+          <div class="tab-pane fade" id="tab-writing" role="tabpanel">
+            <div class="row g-4 justify-content-center">
+              <article class="col-12 col-md-6 col-lg-5">
+                <div class="card tool-card h-100 p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h5 fw-bold mb-0"><i class="bi bi-chat-dots me-2 text-info"></i>ChatGPT</h3>
+                    <span class="badge bg-success-subtle text-success">Freemium</span>
+                  </div>
+                  <p class="text-secondary small">Great for brainstorming outlines, simplifying complex theory, and generating mock viva questions before exams.</p>
+                  <a href="https://chatgpt.com" target="_blank" rel="noopener" class="btn btn-glow btn-sm mt-auto">Open ChatGPT</a>
+                </div>
+              </article>
+              <article class="col-12 col-md-6 col-lg-5">
+                <div class="card tool-card h-100 p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h5 fw-bold mb-0"><i class="bi bi-search me-2 text-info"></i>Perplexity AI</h3>
+                    <span class="badge bg-success-subtle text-success">Free Tier</span>
+                  </div>
+                  <p class="text-secondary small">Answers research questions with direct, verifiable web links so you can double-check every source.</p>
+                  <a href="https://www.perplexity.ai" target="_blank" rel="noopener" class="btn btn-glow btn-sm mt-auto">Open Perplexity</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- DESIGN TAB -->
+          <div class="tab-pane fade" id="tab-design" role="tabpanel">
+            <div class="row g-4 justify-content-center">
+              <article class="col-12 col-md-6 col-lg-5">
+                <div class="card tool-card h-100 p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h5 fw-bold mb-0"><i class="bi bi-brush me-2 text-info"></i>Canva Magic Studio</h3>
+                    <span class="badge bg-success-subtle text-success">Freemium</span>
+                  </div>
+                  <p class="text-secondary small">Fastest way to design hackathon posters, lab report covers, and clean classroom presentations.</p>
+                  <a href="https://www.canva.com" target="_blank" rel="noopener" class="btn btn-glow btn-sm mt-auto">Open Canva</a>
+                </div>
+              </article>
+              <article class="col-12 col-md-6 col-lg-5">
+                <div class="card tool-card h-100 p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h3 class="h5 fw-bold mb-0"><i class="bi bi-easel me-2 text-info"></i>Gamma</h3>
+                    <span class="badge bg-success-subtle text-success">Free Credits</span>
+                  </div>
+                  <p class="text-secondary small">Auto-generates modern slide decks from your project summary with clean typography and layout balance.</p>
+                  <a href="https://gamma.app" target="_blank" rel="noopener" class="btn btn-glow btn-sm mt-auto">Open Gamma</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CSS3 ANIMATIONS & TRANSITIONS LAB (6-CARD SHOWCASE)
+         ========================================================= -->
+    <section id="animations" class="py-5 section-alt">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="section-eyebrow">CSS3 MOTION LAB</span>
+          <h2 class="section-title fw-bold mt-2">Animations &amp; Transitions Showcase</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1. Bouncing Character / Bot -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="anim-card h-100 text-center p-4 d-flex flex-column justify-content-center">
+              <h3 class="h5 fw-bold mb-3">Bouncing AI Bot</h3>
+              <div class="anim-stage d-flex align-items-center justify-content-center">
+                <div class="anim-bounce" aria-hidden="true">🤖</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Rotating Object -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="anim-card h-100 text-center p-4 d-flex flex-column justify-content-center">
+              <h3 class="h5 fw-bold mb-3">Rotating Object</h3>
+              <div class="anim-stage d-flex align-items-center justify-content-center">
+                <div class="anim-rotate" aria-hidden="true">⚙️</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Glowing Text -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="anim-card h-100 text-center p-4 d-flex flex-column justify-content-center">
+              <h3 class="h5 fw-bold mb-3">Glowing Text</h3>
+              <div class="anim-stage d-flex align-items-center justify-content-center">
+                <div class="anim-glow-text">AI READY!</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Moving Ball -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="anim-card h-100 text-center p-4 d-flex flex-column justify-content-center">
+              <h3 class="h5 fw-bold mb-3">Moving Ball</h3>
+              <div class="anim-stage d-flex align-items-center justify-content-center">
+                <div class="ball-track">
+                  <div class="moving-ball"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Pulse Effect -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="anim-card h-100 text-center p-4 d-flex flex-column justify-content-center">
+              <h3 class="h5 fw-bold mb-3">Pulse Effect</h3>
+              <div class="anim-stage d-flex align-items-center justify-content-center">
+                <div class="pulse-circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. 3D Hover Effect -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="anim-card h-100 text-center p-4 d-flex flex-column justify-content-center">
+              <h3 class="h5 fw-bold mb-3">3D Hover Effect</h3>
+              <div class="anim-stage d-flex align-items-center justify-content-center">
+                <div class="hover-3d-box" tabindex="0">Hover Me</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         COMPARISON TABLE (HTML5 Table + Bootstrap Responsive)
+         ========================================================= -->
+    <section id="compare" class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="section-eyebrow">SIDE-BY-SIDE</span>
+          <h2 class="section-title fw-bold mt-2">Student Plan Comparison</h2>
+        </div>
+
+        <div class="glass-panel p-2 p-md-3">
+          <div class="table-responsive">
+            <table class="table table-dark table-hover align-middle mb-0 custom-table">
+              <caption class="text-secondary small px-3 pt-3">Comparison of top AI tools based on student accessibility and pricing.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Tool</th>
+                  <th scope="col">Primary Category</th>
+                  <th scope="col">Free Tier</th>
+                  <th scope="col">Student Discount / Perk</th>
+                  <th scope="col" class="text-end">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-semibold"><i class="bi bi-stars text-info me-2"></i>ChatGPT</td>
+                  <td>Writing &amp; Tutoring</td>
+                  <td><span class="badge bg-success-subtle text-success">Yes</span></td>
+                  <td>Generous free web &amp; mobile access</td>
+                  <td class="text-end text-warning">★★★★★</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold"><i class="bi bi-github text-info me-2"></i>GitHub Copilot</td>
+                  <td>Code Assistant</td>
+                  <td><span class="badge bg-info-subtle text-info">Student Pack</span></td>
+                  <td>100% Free with verified college ID</td>
+                  <td class="text-end text-warning">★★★★★</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold"><i class="bi bi-search text-info me-2"></i>Perplexity AI</td>
+                  <td>Cited Research</td>
+                  <td><span class="badge bg-success-subtle text-success">Yes</span></td>
+                  <td>Unlimited quick searches with citations</td>
+                  <td class="text-end text-warning">★★★★☆</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold"><i class="bi bi-palette text-info me-2"></i>Canva AI</td>
+                  <td>Slides &amp; Graphics</td>
+                  <td><span class="badge bg-success-subtle text-success">Yes</span></td>
+                  <td>Thousands of free education templates</td>
+                  <td class="text-end text-warning">★★★★☆</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MEDIA SECTION (HTML5 Audio, Video & Ordered List)
+         ========================================================= -->
+    <section id="media" class="py-5 section-alt">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="section-eyebrow">ETHICAL WORKFLOW</span>
+          <h2 class="section-title fw-bold mt-2">How to Use AI Responsibly</h2>
+        </div>
+
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <aside class="glass-panel p-4 h-100">
+              <h3 class="h5 fw-bold mb-3"><i class="bi bi-shield-check text-info me-2"></i>The 3-Step Academic Rule</h3>
+              <ol class="step-list ps-3 mb-4">
+                <li class="mb-3">
+                  <strong>Outline First:</strong> Write your own rough structure before prompting an AI assistant.
+                </li>
+                <li class="mb-3">
+                  <strong>Learn, Don't Copy:</strong> Ask AI to explain <em>why</em> a piece of code works instead of blindly pasting it.
+                </li>
+                <li>
+                  <strong>Verify Facts:</strong> Always double-check statistics, historical dates, and citations against primary sources.
+                </li>
+              </ol>
+
+              <!-- HTML5 Audio Element -->
+              <div class="audio-box p-3 rounded-3">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <i class="bi bi-headphones text-info"></i>
+                  <span class="small fw-semibold">Focus Study Lo-Fi Sample (HTML5 Audio)</span>
+                </div>
+                <audio controls class="w-100">
+                  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                  Your browser does not support the HTML5 audio element.
+                </audio>
+              </div>
+            </aside>
+          </div>
+
+          <div class="col-lg-6">
+            <!-- HTML5 Video Element -->
+            <div class="glass-panel p-2">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                <video controls poster="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80">
+                  <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                  Your browser does not support the HTML5 video tag.
+                </video>
+              </div>
+              <div class="px-2 pt-2 d-flex justify-content-between align-items-center small text-secondary">
+                <span><i class="bi bi-play-circle me-1 text-info"></i>Quick Platform Walkthrough (HTML5 Video)</span>
+                <span>HD &bull; 16:9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FAQ SECTION (Bootstrap Accordion)
+         ========================================================= -->
+    <section id="faq" class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5">
+          <span class="section-eyebrow">QUESTIONS</span>
+          <h2 class="section-title fw-bold mt-2">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion custom-accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
+                    Are all tools on EduAI Hub completely free?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">
+                    Every tool listed here offers either a generous free tier or a verified 100% free student license (like GitHub Copilot via the GitHub Student Developer Pack).
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    How do I claim free student perks?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">
+                    Use your official college email address or upload a photo of your valid student ID card on platforms like GitHub Education or Canva for Education.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Can I suggest a new AI tool for this directory?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary">
+                    Yes! Scroll down to the Submit Tool form below, enter the tool name, URL, and category, and it will be reviewed for the next directory update.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SUBMIT TOOL FORM (HTML5 Validation + Floating Labels)
+         ========================================================= -->
+    <section id="submit-tool" class="py-5 section-alt">
+      <div class="container py-4">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <span class="section-eyebrow">CONTRIBUTE</span>
+            <h2 class="fw-bold display-6 mt-2 mb-3">Know a Great Student AI Tool?</h2>
+            <p class="text-secondary mb-4">
+              Help fellow students save hours on assignments. Submit a tool that has a genuine free tier or student discount.
+            </p>
+            <ul class="list-unstyled text-secondary d-grid gap-2">
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i>Reviewed within 48 hours</li>
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i>Must have a free or student plan</li>
+              <li><i class="bi bi-check-circle-fill text-info me-2"></i>Zero spam — your email stays private</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7">
+            <form class="glass-panel p-4 p-md-5" action="#submit-tool" method="get">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control" id="toolName" name="toolName" placeholder="Perplexity AI" required minlength="2">
+                    <label for="toolName">Tool Name *</label>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <select class="form-select" id="category" name="category" required>
+                      <option value="" selected disabled>Choose...</option>
+                      <option value="coding">Coding</option>
+                      <option value="writing">Writing &amp; Research</option>
+                      <option value="design">Design &amp; Slides</option>
+                      <option value="exam">Exam Prep</option>
+                    </select>
+                    <label for="category">Category *</label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-floating">
+                    <input type="url" class="form-control" id="toolUrl" name="toolUrl" placeholder="https://example.com" required>
+                    <label for="toolUrl">Website URL (https://...) *</label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-floating">
+                    <input type="email" class="form-control" id="email" name="email" placeholder="student@college.edu" required>
+                    <label for="email">Your Student Email *</label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-floating">
+                    <textarea class="form-control" placeholder="Why is this tool useful?" id="reason" name="reason" style="height: 100px" required minlength="10"></textarea>
+                    <label for="reason">Why do you recommend it? *</label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="freeCheck" required>
+                    <label class="form-check-label small text-secondary" for="freeCheck">
+                      I confirm this tool has a free tier or verified student discount.
+                    </label>
+                  </div>
+                </div>
+
+                <div class="col-12 mt-3">
+                  <button type="submit" class="btn btn-glow w-100 py-3 fw-semibold">
+                    <i class="bi bi-send me-2"></i>Submit Tool for Review
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SEMANTIC FOOTER
+       ========================================================= -->
+  <footer class="footer-section py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <a class="navbar-brand fw-bold fs-5 text-white text-decoration-none" href="#">
+            ⚡ EduAI <span class="text-gradient">Hub</span>
+          </a>
+          <p class="text-secondary small mt-2 mb-0">
+            Crafted with HTML5, CSS3 &amp; Bootstrap 5 using Mobile-First &amp; Minimalist UI Principles.
+          </p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-2">
+            <a href="#tools" class="footer-link">Directory</a>
+            <a href="#animations" class="footer-link">Animations</a>
+            <a href="#compare" class="footer-link">Compare</a>
+            <a href="#media" class="footer-link">Study Guide</a>
+            <a href="#faq" class="footer-link">FAQ</a>
+          </div>
+          <small class="text-secondary">&copy; 2026 EduAI Hub. All rights reserved.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOOTSTRAP MODALS (Interactive Tool Details)
+       ========================================================= -->
+  <div class="modal fade" id="modalChatGPT" tabindex="-1" aria-labelledby="modalChatGPTLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h4 class="modal-title h5 fw-bold" id="modalChatGPTLabel">ChatGPT — Quick Overview</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p><strong>Best For:</strong> Breaking down difficult lecture topics, generating viva practice questions, and debugging code snippets.</p>
+          <p class="mb-0"><strong>Pro Tip:</strong> Ask it to <em>"Explain this concept like I'm preparing for a 10-mark exam question"</em> for structured answers.</p>
+        </div>
+        <div class="modal-footer border-secondary-subtle">
+          <button type="button" class="btn btn-outline-glass btn-sm" data-bs-dismiss="modal">Close</button>
+          <a href="https://chatgpt.com" target="_blank" rel="noopener" class="btn btn-glow btn-sm">Launch ChatGPT</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalCopilot" tabindex="-1" aria-labelledby="modalCopilotLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h4 class="modal-title h5 fw-bold" id="modalCopilotLabel">GitHub Copilot — Quick Overview</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p><strong>Best For:</strong> Writing HTML/CSS layouts faster, autocompleting boilerplate logic, and understanding unfamiliar syntax in VS Code.</p>
+          <p class="mb-0"><strong>Student Perk:</strong> 100% free once you verify your college ID via GitHub Education.</p>
+        </div>
+        <div class="modal-footer border-secondary-subtle">
+          <button type="button" class="btn btn-outline-glass btn-sm" data-bs-dismiss="modal">Close</button>
+          <a href="https://github.com/features/copilot" target="_blank" rel="noopener" class="btn btn-glow btn-sm">Launch Copilot</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalCanva" tabindex="-1" aria-labelledby="modalCanvaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-modal">
+        <div class="modal-header border-secondary-subtle">
+          <h4 class="modal-title h5 fw-bold" id="modalCanvaLabel">Canva Magic Studio — Quick Overview</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p><strong>Best For:</strong> Creating college presentations, event posters, and clean visual diagrams in minutes.</p>
+          <p class="mb-0"><strong>Pro Tip:</strong> Start with a clean minimalist template and stick to 2 brand colors for a polished look.</p>
+        </div>
+        <div class="modal-footer border-secondary-subtle">
+          <button type="button" class="btn btn-outline-glass btn-sm" data-bs-dismiss="modal">Close</button>
+          <a href="https://www.canva.com" target="_blank" rel="noopener" class="btn btn-glow btn-sm">Launch Canva</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle (Navbar, Tabs, Modals, Accordion) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
